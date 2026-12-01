@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="274" viewBox="0 0 1100 274" role="img" aria-labelledby="title desc">
+  <title id="title">sanda-tt</title><desc id="desc">Embedded systems, signal processing and developer tools, illustrated as a circuit board.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b34"/><stop offset="1" stop-color="#122747"/></linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#43658a" opacity=".23"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1098" height="272" rx="25" fill="url(#bg)" stroke="#385679" stroke-width="2"/>
+  <rect x="2" y="2" width="1096" height="270" rx="24" fill="url(#grid)"/>
+  <g font-family="monospace" fill="#7ef3d3" font-size="17" font-weight="700" letter-spacing="3"><text x="56" y="62">01 / BUILD LOG</text><text x="56" y="233" font-size="15" letter-spacing="1.2">FIRMWARE / SIGNALS / OPEN SOURCE</text></g>
+  <text x="51" y="145" font-family="system-ui,sans-serif" font-size="79" font-weight="800" letter-spacing="-3" fill="#f5f8ff">sanda-tt</text>
+  <text x="57" y="183" font-family="system-ui,sans-serif" font-size="23" fill="#b8cee9">Embedded systems, signal processing &amp; developer tools</text>
+  <g stroke="#63e4c4" stroke-width="2.5" fill="none" opacity=".8" stroke-linejoin="round">
+    <path d="M705 66h79l38 36h23m-170 47h154l16-16m-111 66h57l42-42h12m96-58h28l40-33h30m-98 61h94m-94 25h39l40 47h20"/>
+    <circle cx="705" cy="66" r="5"/><circle cx="675" cy="149" r="5"/><circle cx="734" cy="199" r="5"/><circle cx="1039" cy="66" r="5"/><circle cx="1035" cy="127" r="5"/><circle cx="1040" cy="199" r="5"/>
+  </g>
+  <rect x="845" y="83" width="96" height="96" rx="13" fill="#10334b" stroke="#85f8db" stroke-width="2"/>
+  <path d="M858 132h12l8-19 12 37 10-29 9 11h19" fill="none" stroke="#ffbf74" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
