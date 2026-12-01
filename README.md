@@ -1,12 +1,9 @@
 ![Five anime personifications in an electronics lab: GPT, Claude, Grok, Gemini, and DeepSeek](assets/ai-lab-banner-v2.webp)
 
-<sub>AI-gijinka fan art, inspired by [the community’s unofficial character concepts](https://github.com/HABAI182/ai-girls-atlas). No brand affiliation.</sub>
 
 ## Hi, I’m sanda-tt 👋
 
-I work on embedded systems, signal processing, and the tools that make both easier to test. I like projects you can run yourself and fixes that come with a reproducible test.
-
-我喜欢把硬件、算法和工具串起来，做成能跑、能测、别人也能复现的东西。
+I work on making a better world and realizing my dream
 
 ### 🔧 Projects
 
