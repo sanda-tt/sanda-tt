@@ -1,16 +1,21 @@
-## Hi there 👋
+![sanda-tt: Embedded systems, signal processing and developer tools](assets/banner.svg)
 
-<!--
-**sanda-tt/sanda-tt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I’m sanda-tt 👋
 
-Here are some ideas to get you started:
+I work on embedded systems, signal processing, and the tools that make both easier to test. I like projects you can run yourself and fixes that come with a reproducible test.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+我喜欢把硬件、算法和工具串起来，做成能跑、能测、别人也能复现的东西。
+
+### 🔧 Projects
+
+| Project | What it does |
+| :-- | :-- |
+| **[AgentCode Live](https://github.com/sanda-tt/agentcode-live)** | Live view for coding-agent activity in VS Code. |
+| **[Six-Mic TDOA Lab](https://github.com/sanda-tt/six-mic-tdoa-lab)** | Reproducible acoustic-localization simulations comparing planar and staggered microphone arrays. |
+
+### 🌱 Upstream contributions
+
+**[EasyEDA FreeRouting integration · PR #2](https://github.com/easyeda/eext-freerouting-intergration/pull/2)**  
+Added a check before replacing PCB routes so that empty or truncated routing results do not clear the canvas. Merged upstream and shipped in **[v1.7.20](https://github.com/easyeda/eext-freerouting-intergration/releases/tag/v1.7.20)**.
+
+`STM32` · `ESP32` · `PCB` · `Python` · `Signal processing`
