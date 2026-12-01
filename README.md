@@ -1,4 +1,4 @@
-![Four anime personifications in an electronics lab: GPT, Claude, Grok, and DeepSeek](assets/ai-lab-banner.webp)
+![Five anime personifications in an electronics lab: GPT, Claude, Grok, Gemini, and DeepSeek](assets/ai-lab-banner-v2.webp)
 
 <sub>AI-gijinka fan art, inspired by [the community’s unofficial character concepts](https://github.com/HABAI182/ai-girls-atlas). No brand affiliation.</sub>
 
