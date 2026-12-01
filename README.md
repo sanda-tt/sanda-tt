@@ -1,4 +1,6 @@
-![sanda-tt: Embedded systems, signal processing and developer tools](assets/banner.svg)
+![Four anime personifications in an electronics lab: GPT, Claude, Grok, and DeepSeek](assets/ai-lab-banner.webp)
+
+<sub>AI-gijinka fan art, inspired by [the community’s unofficial character concepts](https://github.com/HABAI182/ai-girls-atlas). No brand affiliation.</sub>
 
 ## Hi, I’m sanda-tt 👋
 
