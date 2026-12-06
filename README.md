@@ -17,4 +17,4 @@ I work on making a better world and realizing my dream
 **[EasyEDA FreeRouting integration · PR #2](https://github.com/easyeda/eext-freerouting-intergration/pull/2)**  
 Added a check before replacing PCB routes so that empty or truncated routing results do not clear the canvas. Merged upstream and shipped in **[v1.7.20](https://github.com/easyeda/eext-freerouting-intergration/releases/tag/v1.7.20)**.
 
-`Embedded Systems` · `Full-Stack` · `3d` · `Filmmaker` · `Signal`
+`Embedded Systems` · `Full-Stack` · `3d` · `Filmmaker` · `Signal` -Just kidding
